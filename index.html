@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Mais1 Café Adrianópolis</title>
+<meta name="claude:search" content="Página de links de uma cafeteria, para o cliente abrir pelo QR code da mesa. Mostra o Wi-Fi com botão de copiar a senha, o cardápio completo em fotos que passam para o lado, horário de funcionamento e botões para Instagram, avaliação no Google e rota no mapa. Visual amarelo e preto, no estilo link na bio.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FFB000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--y:#FFB000;--k:#111;--w:#fff;--c:#FFF3D6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--k);color:var(--k);font:16px/1.45 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+main{max-width:520px;margin:0 auto;background:var(--y);min-height:100vh}
+header{text-align:center;padding:36px 20px 22px}
+header img{width:92px;height:auto;display:block;margin:0 auto 14px}
+h1{font-weight:900;font-size:34px;line-height:1.05;margin:0}
+h1 small{display:block;font-size:20px;font-weight:700;margin-top:6px}
+.addr{font-size:14px;margin:10px 0 0;font-weight:500}
+section{padding:0 16px 18px}
+.btn{display:flex;align-items:center;gap:14px;background:var(--k);color:var(--w);border-radius:16px;padding:16px 18px;margin-bottom:10px;font-weight:700;font-size:17px;min-height:60px;border:0;width:100%;font-family:inherit;cursor:pointer;text-align:left}
+.btn svg{width:26px;height:26px;flex:none;fill:var(--y)}
+.btn span{flex:1}
+.btn i{font-style:normal;font-size:13px;font-weight:500;opacity:.75;display:block}
+.btn:focus-visible,.chip:focus-visible,.nav:focus-visible{outline:3px solid var(--w);outline-offset:2px}
+.wifi{background:var(--w);border-radius:18px;padding:16px 18px;margin-bottom:10px}
+.wifi h2{margin:0 0 10px;font-size:18px;font-weight:900;display:flex;gap:10px;align-items:center}
+.wifi h2 svg{width:24px;height:24px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #eee}
+.row b{font-size:18px;word-break:break-all}
+.row small{display:block;font-size:13px;color:#555}
+.copy{background:var(--y);border:0;border-radius:12px;font:700 15px Inter,sans-serif;padding:0 16px;min-height:44px;cursor:pointer;flex:none}
+.menu{background:var(--k);color:var(--w);padding:24px 0 20px;margin:8px 0 0}
+.menu h2{font-size:30px;font-weight:900;line-height:1.05;margin:0 16px 4px;color:var(--y)}
+.menu p{margin:0 16px 14px;font-size:14px;opacity:.8}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:0 16px 14px;scrollbar-width:none}
+.chip{flex:none;background:#2a2a2a;color:var(--w);border:0;border-radius:999px;padding:0 16px;min-height:40px;font:700 14px Inter,sans-serif;cursor:pointer}
+.chip.on{background:var(--y);color:var(--k)}
+.rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px;scrollbar-width:none}
+.rail::-webkit-scrollbar,.chips::-webkit-scrollbar{display:none}
+.rail button{flex:0 0 72%;scroll-snap-align:center;border:0;padding:0;background:none;cursor:zoom-in;border-radius:14px;overflow:hidden}
+.rail img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;display:block;background:#222}
+.ctrl{display:flex;justify-content:center;gap:12px;margin-top:14px;align-items:center;font-size:14px}
+.nav{background:var(--y);border:0;border-radius:50%;width:44px;height:44px;font:900 20px Inter,sans-serif;cursor:pointer}
+.hours{background:var(--w);border-radius:18px;padding:16px 18px;margin:18px 0 10px}
+.hours h2{margin:0 0 8px;font-size:18px;font-weight:900}
+.hours div{display:flex;justify-content:space-between;padding:6px 0;border-top:1px solid #eee;gap:10px}
+footer{text-align:center;font-size:13px;padding:8px 16px 28px}
+#lb{position:fixed;inset:0;background:#000;display:none;z-index:9;flex-direction:column}
+#lb.on{display:flex}
+#lbr{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+#lbr::-webkit-scrollbar{display:none}
+#lbr div{flex:0 0 100%;scroll-snap-align:center;display:flex;align-items:center;justify-content:center}
+#lbr img{max-width:100%;max-height:100%;object-fit:contain}
+#lb .bar{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;color:var(--w);gap:8px}
+#lb .bar button{min-width:44px}
+#x{background:var(--w)!important}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="img/logo.png" alt="Logo Mais1 Café">
+  <h1>Mais1 Café<small>Adrianópolis</small></h1>
+  <p class="addr">Av. Umberto Calderaro (antiga Paraíba), 721 · Loja 6<br>dentro do Posto Shell, esquina com a R. Fortaleza</p>
+</header>
+
+<section>
+  <div class="wifi">
+    <h2><svg viewBox="0 0 24 24"><path d="M12 18.5a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5ZM12 13c2.2 0 4.2.9 5.6 2.3l-1.8 1.8A5.4 5.4 0 0 0 12 15.5c-1.5 0-2.8.6-3.8 1.6l-1.8-1.8A7.9 7.9 0 0 1 12 13Zm0-5c3.6 0 6.8 1.4 9.2 3.7l-1.8 1.8A10.5 10.5 0 0 0 12 10.5c-2.9 0-5.5 1.1-7.4 3L2.8 11.7A13 13 0 0 1 12 8Zm0-5c5 0 9.4 2 12.7 5.1l-1.8 1.8A15.5 15.5 0 0 0 12 5.5C7.8 5.5 3.9 7.2 1.1 9.9L-.7 8.1A18 18 0 0 1 12 3Z"/></svg>Wi-Fi grátis</h2>
+    <div class="row"><div><small>Rede</small><b>Mais1Cafe-5G</b></div></div>
+    <div class="row"><div><small>Senha</small><b id="pw">MelhorcafedoBrasil</b></div><button class="copy" id="cp" type="button">Copiar senha</button></div>
+  </div>
+
+  <a class="btn" href="#cardapio"><svg viewBox="0 0 24 24"><path d="M4 3h13a3 3 0 0 1 3 3v15H7a3 3 0 0 1-3-3V3Zm3 15h11V6a1 1 0 0 0-1-1H6v12.2c.3-.1.6-.2 1-.2Zm1-10h7v2H8V8Zm0 4h7v2H8v-2Z"/></svg><span>Cardápio com fotos<i>Cafés, geladas, salgados, doces e autorais</i></span></a>
+  <a class="btn" href="https://www.instagram.com/mais1cafe.adrianopolis/"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.5-3.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4ZM7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Z"/></svg><span>Instagram<i>@mais1cafe.adrianopolis</i></span></a>
+  <a class="btn" href="https://g.page/r/CUagHZE3FCuxEAI/review"><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><span>Avalie a gente no Google<i>Leva 1 minuto e ajuda muito</i></span></a>
+  <a class="btn" href="https://g.page/r/CUagHZE3FCuxEAI"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7Zm0 4.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"/></svg><span>Como chegar<i>Abrir no Google Maps</i></span></a>
+</section>
+
+<div class="menu" id="cardapio">
+  <h2>Cardápio</h2>
+  <p>Arraste para o lado. Toque na foto para ampliar.</p>
+  <div class="chips" id="chips"></div>
+  <div class="rail" id="rail"></div>
+  <div class="ctrl"><button class="nav" id="pv" type="button" aria-label="Anterior">‹</button><span id="pos"></span><button class="nav" id="nx" type="button" aria-label="Próxima">›</button></div>
+</div>
+
+<section>
+  <div class="hours">
+    <h2>Horário de funcionamento</h2>
+    <div><span>Segunda a sábado</span><b>7h às 20h</b></div>
+    <div><span>Domingo</span><b>8h às 12h · 16h às 20h</b></div>
+  </div>
+</section>
+<footer>Mais1 Café Adrianópolis · Manaus/AM</footer>
+</main>
+
+<div id="lb" role="dialog" aria-label="Cardápio ampliado">
+  <div class="bar"><button class="nav" id="lp" type="button" aria-label="Anterior">‹</button><span id="lpos"></span><button class="nav" id="ln" type="button" aria-label="Próxima">›</button><button class="nav" id="x" type="button" aria-label="Fechar">✕</button></div>
+  <div id="lbr"></div>
+</div>
+
+<script>
+{
+const P=[
+['01','Cafés especiais','Cafés'],['02','Cappuccinos','Cafés'],['03','Sem café','Cafés'],['04','Performance','Cafés'],
+['05','Bebidas geladas','Geladas'],['06','Bebidas geladas','Geladas'],['07','Bebidas geladas sem café','Geladas'],['08','Refrescantes','Geladas'],['09','Refrescantes','Geladas'],
+['12','Salgados','Comidas'],['13','Salgados','Comidas'],['14','Sanduíches na baguete','Comidas'],['15','Sanduíches no croissant','Comidas'],['16','Sanduíches fit','Comidas'],
+['17','Croissants','Doces'],['18','Sobremesas','Doces'],['19','Bolos','Doces'],
+['20','Cappuccinos autorais','Autorais'],['21','Sem café autorais','Autorais'],['22','Sem café autorais','Autorais'],['23','Red Bull','Autorais'],['25','Autorais','Autorais'],['26','Autorais','Autorais'],['27','Autorais','Autorais'],
+['10','Para casa','Para casa'],['11','Para casa','Para casa']];
+const cats=[...new Set(P.map(p=>p[2]))];
+const $=i=>document.getElementById(i);
+const rail=$('rail'),chips=$('chips'),lbr=$('lbr'),lb=$('lb');
+chips.innerHTML=cats.map((c,i)=>`<button class="chip${i?'':' on'}" type="button" data-c="${c}">${c}</button>`).join('');
+rail.innerHTML=P.map((p,i)=>`<button type="button" data-i="${i}" aria-label="Ampliar ${p[1]}"><img src="img/t${p[0]}.jpg" alt="${p[1]}" loading="lazy" width="360" height="640"></button>`).join('');
+lbr.innerHTML=P.map(p=>`<div><img data-src="img/m${p[0]}.jpg" alt="${p[1]}"></div>`).join('');
+const items=[...rail.children];
+let cur=0;
+function go(i){i=Math.max(0,Math.min(P.length-1,i));items[i].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'})}
+function mark(i){cur=i;$('pos').textContent=`${i+1} de ${P.length}`;for(const b of chips.children)b.classList.toggle('on',b.dataset.c===P[i][2])}
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting&&e.intersectionRatio>.6)mark(+e.target.dataset.i)},{root:rail,threshold:[.6]});
+items.forEach(b=>io.observe(b));mark(0);
+$('pv').onclick=()=>go(cur-1);$('nx').onclick=()=>go(cur+1);
+chips.onclick=e=>{const c=e.target.dataset.c;if(c)go(P.findIndex(p=>p[2]===c))};
+const slides=[...lbr.children];let lc=0;
+function load(i){for(const j of[i-1,i,i+1]){const im=slides[j]?.firstChild;if(im&&!im.src)im.src=im.dataset.src}}
+function lgo(i){i=Math.max(0,Math.min(P.length-1,i));slides[i].scrollIntoView({inline:'center',block:'nearest'})}
+const lio=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting&&e.intersectionRatio>.6){lc=slides.indexOf(e.target);$('lpos').textContent=`${P[lc][1]} · ${lc+1}/${P.length}`;load(lc)}},{root:lbr,threshold:[.6]});
+slides.forEach(s=>lio.observe(s));
+rail.onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;lb.classList.add('on');load(i);lgo(i);$('x').focus()};
+function close(){lb.classList.remove('on');go(lc)}
+$('x').onclick=close;$('lp').onclick=()=>lgo(lc-1);$('ln').onclick=()=>lgo(lc+1);
+addEventListener('keydown',e=>{const o=lb.classList.contains('on');if(e.key==='Escape'&&o)close();if(e.key==='ArrowRight')o?lgo(lc+1):go(cur+1);if(e.key==='ArrowLeft')o?lgo(lc-1):go(cur-1)});
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText($('pw').textContent);$('cp').textContent='Copiada!'}catch{const r=document.createRange();r.selectNodeContents($('pw'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('cp').textContent='Selecionada'}setTimeout(()=>$('cp').textContent='Copiar senha',2000)};
+}
+</script>
+</body>
+</html>
